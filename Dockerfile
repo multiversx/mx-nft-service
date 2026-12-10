@@ -1,4 +1,4 @@
-FROM node:24.22.3 AS build
+FROM node:24.24.0 AS build
 RUN apt update
 RUN apt install build-essential
 RUN useradd -m multiversx
